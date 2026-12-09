@@ -1,0 +1,199 @@
+{
+  "environment": {
+    "python_version": "3.13.6",
+    "os": "Windows 10",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel"
+  },
+  "lamport_ots": {
+    "iterations": 50,
+    "payload_bytes": 1048576,
+    "private_key_bytes": 16384,
+    "public_key_bytes": 16384,
+    "signature_bytes": 8192,
+    "keygen_ms_mean": 1.336,
+    "keygen_ms_stdev": 0.677,
+    "sign_ms_mean": 3.657,
+    "sign_ms_stdev": 0.889,
+    "verify_ms_mean": 3.755,
+    "verify_ms_stdev": 0.73,
+    "keygen_peak_kb": 95.28,
+    "sign_peak_kb": 4.86,
+    "verify_peak_kb": 2.43
+  },
+  "merkle_benchmarks": [
+    {
+      "height": 2,
+      "max_releases": 4,
+      "root_public_key_bytes": 32,
+      "signature_bytes": 24648,
+      "auth_path_bytes": 64,
+      "seed_only_sk_bytes": 32,
+      "cached_tree_sk_kb": 128.2,
+      "keygen_ms": 29.9,
+      "sign_ms_mean": 3.896,
+      "verify_ms_mean": 3.694,
+      "keygen_peak_mb": 0.331
+    },
+    {
+      "height": 3,
+      "max_releases": 8,
+      "root_public_key_bytes": 32,
+      "signature_bytes": 24680,
+      "auth_path_bytes": 96,
+      "seed_only_sk_bytes": 32,
+      "cached_tree_sk_kb": 256.5,
+      "keygen_ms": 65.73,
+      "sign_ms_mean": 3.288,
+      "verify_ms_mean": 4.274,
+      "keygen_peak_mb": 0.794
+    },
+    {
+      "height": 4,
+      "max_releases": 16,
+      "root_public_key_bytes": 32,
+      "signature_bytes": 24712,
+      "auth_path_bytes": 128,
+      "seed_only_sk_bytes": 32,
+      "cached_tree_sk_kb": 513.0,
+      "keygen_ms": 130.07,
+      "sign_ms_mean": 3.095,
+      "verify_ms_mean": 4.48,
+      "keygen_peak_mb": 1.449
+    },
+    {
+      "height": 5,
+      "max_releases": 32,
+      "root_public_key_bytes": 32,
+      "signature_bytes": 24744,
+      "auth_path_bytes": 160,
+      "seed_only_sk_bytes": 32,
+      "cached_tree_sk_kb": 1026.0,
+      "keygen_ms": 257.24,
+      "sign_ms_mean": 3.853,
+      "verify_ms_mean": 3.636,
+      "keygen_peak_mb": 2.973
+    },
+    {
+      "height": 6,
+      "max_releases": 64,
+      "root_public_key_bytes": 32,
+      "signature_bytes": 24776,
+      "auth_path_bytes": 192,
+      "seed_only_sk_bytes": 32,
+      "cached_tree_sk_kb": 2052.0,
+      "keygen_ms": 513.95,
+      "sign_ms_mean": 3.879,
+      "verify_ms_mean": 3.64,
+      "keygen_peak_mb": 6.02
+    },
+    {
+      "height": 7,
+      "max_releases": 128,
+      "root_public_key_bytes": 32,
+      "signature_bytes": 24808,
+      "auth_path_bytes": 224,
+      "seed_only_sk_bytes": 32,
+      "cached_tree_sk_kb": 4104.0,
+      "keygen_ms": 1046.83,
+      "sign_ms_mean": 3.191,
+      "verify_ms_mean": 4.909,
+      "keygen_peak_mb": 12.116
+    },
+    {
+      "height": 8,
+      "max_releases": 256,
+      "root_public_key_bytes": 32,
+      "signature_bytes": 24840,
+      "auth_path_bytes": 256,
+      "seed_only_sk_bytes": 32,
+      "cached_tree_sk_kb": 8208.0,
+      "keygen_ms": 2090.3,
+      "sign_ms_mean": 3.184,
+      "verify_ms_mean": 4.605,
+      "keygen_peak_mb": 24.31
+    }
+  ],
+  "bandwidth_overhead": {
+    "package_sizes": [
+      "50 KB Patch",
+      "500 KB Hotfix",
+      "5 MB Update",
+      "50 MB Release"
+    ],
+    "schemes": [
+      {
+        "name": "ECDSA P-256 (Classical)",
+        "quantum_safe": false,
+        "pk_bytes": 64,
+        "sig_bytes": 64,
+        "overhead_pct": {
+          "50 KB Patch": 0.125,
+          "500 KB Hotfix": 0.0125,
+          "5 MB Update": 0.0012,
+          "50 MB Release": 0.0001
+        }
+      },
+      {
+        "name": "NIST ML-DSA-44 (FIPS 204)",
+        "quantum_safe": true,
+        "pk_bytes": 1312,
+        "sig_bytes": 2420,
+        "overhead_pct": {
+          "50 KB Patch": 4.7266,
+          "500 KB Hotfix": 0.4727,
+          "5 MB Update": 0.0462,
+          "50 MB Release": 0.0046
+        }
+      },
+      {
+        "name": "NIST SLH-DSA-128s (FIPS 205)",
+        "quantum_safe": true,
+        "pk_bytes": 32,
+        "sig_bytes": 7856,
+        "overhead_pct": {
+          "50 KB Patch": 15.3438,
+          "500 KB Hotfix": 1.5344,
+          "5 MB Update": 0.1498,
+          "50 MB Release": 0.015
+        }
+      },
+      {
+        "name": "Lamport OTS (Our Impl.)",
+        "quantum_safe": true,
+        "pk_bytes": 16384,
+        "sig_bytes": 8192,
+        "overhead_pct": {
+          "50 KB Patch": 16.0,
+          "500 KB Hotfix": 1.6,
+          "5 MB Update": 0.1562,
+          "50 MB Release": 0.0156
+        }
+      },
+      {
+        "name": "NIST SLH-DSA-128f (FIPS 205)",
+        "quantum_safe": true,
+        "pk_bytes": 32,
+        "sig_bytes": 17088,
+        "overhead_pct": {
+          "50 KB Patch": 33.375,
+          "500 KB Hotfix": 3.3375,
+          "5 MB Update": 0.3259,
+          "50 MB Release": 0.0326
+        }
+      },
+      {
+        "name": "Merkle-Lamport h=6 (Our Impl.)",
+        "quantum_safe": true,
+        "pk_bytes": 32,
+        "sig_bytes": 24776,
+        "overhead_pct": {
+          "50 KB Patch": 48.3906,
+          "500 KB Hotfix": 4.8391,
+          "5 MB Update": 0.4726,
+          "50 MB Release": 0.0473
+        }
+      }
+    ]
+  }
+}

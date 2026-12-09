@@ -1,0 +1,6 @@
+# Core cryptographic implementation (Lamport OTS, Merkle Tree, Update Simulator,
+# Demo, and Known-Value Test Vectors) uses ONLY the Python 3 standard library.
+#
+# Optional packages for chart generation and pytest runner:
+matplotlib>=3.7.0
+pytest>=7.0.0
