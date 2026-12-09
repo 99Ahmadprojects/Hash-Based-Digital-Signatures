@@ -1,4 +1,4 @@
-# Hash-Based Digital Signatures (Part B Source Code)
+# Hash-Based Digital Signatures
 
 **Course:** Information Security — Semester Project (Complex Computing Problem)  
 **Institution:** Riphah International University, Islamabad
